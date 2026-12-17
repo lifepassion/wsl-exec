@@ -1,0 +1,4 @@
+interface:
+  display_name: "WSL Exec"
+  short_description: "Run structured commands inside WSL from Codex"
+  default_prompt: "Use $wsl-exec to inspect and work in this WSL project."

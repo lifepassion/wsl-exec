@@ -1,0 +1,27 @@
+{
+  "name": "wsl-exec",
+  "version": "1.0.0",
+  "description": "Run structured commands inside WSL without PowerShell command parsing",
+  "author": {
+    "name": "lifepassion"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "WSL Exec",
+    "shortDescription": "Run commands directly inside WSL from Codex.",
+    "longDescription": "Run isolated Bash commands through a reusable WSL worker. Start background jobs, follow output, cancel tasks, and run batches. Requires Node.js 22+, Linux Python 3.9+ and Bash.",
+    "developerName": "lifepassion",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Inspect this WSL project using native Linux commands.",
+      "Run the build in the background inside WSL and follow its logs."
+    ]
+  },
+  "mcpServers": "./.mcp.json"
+}
+
+

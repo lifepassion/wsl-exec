@@ -1,0 +1,12 @@
+{
+  "name": "wsl-exec-tools",
+  "interface": { "displayName": "WSL Exec" },
+  "plugins": [
+    {
+      "name": "wsl-exec",
+      "source": { "source": "local", "path": "./plugins/wsl-exec" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

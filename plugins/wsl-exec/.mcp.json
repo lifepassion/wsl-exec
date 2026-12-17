@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "wsl-exec": {
+      "command": "node",
+      "args": ["./mcp/server.mjs"],
+      "cwd": "."
+    }
+  }
+}
